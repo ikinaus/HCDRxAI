@@ -1,0 +1,14 @@
+# Datasets and archives
+data/
+*.csv
+*.zip
+
+# Local databases
+*.db
+*.duckdb
+
+# Temporary notebooks
+temp.ipynb
+
+# IDE settings
+.vscode/
